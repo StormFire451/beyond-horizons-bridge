@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="horizonsbridge"
+version="${version}"
+displayName="Horizons Discord Bridge"
+description='''Server-side bridge between the Beyond Horizons server and its Discord bot: status, chat relay, events and seasons.'''
+# Server-only: players do not need this mod installed.
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.horizonsbridge]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.horizonsbridge]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.horizonsbridge]]
+modId="sereneseasons"
+type="optional"
+versionRange="[10,)"
+ordering="AFTER"
+side="BOTH"
